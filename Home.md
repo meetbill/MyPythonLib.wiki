@@ -5,5 +5,4 @@
 > * [其他技巧](https://github.com/BillWang139967/MyPythonLib/wiki/skills)
 
 python 记录
-
-[python](https://github.com/BillWang139967/MyPythonLib/wiki/python)
+> * [python](https://github.com/BillWang139967/MyPythonLib/wiki/python)
