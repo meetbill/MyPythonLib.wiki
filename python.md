@@ -56,3 +56,8 @@ OrderedDict([('a', 1), ('b', 2), ('c', 3)])
 >>> od.keys() # 按照插入的Key的顺序返回
 ['z', 'y', 'x']
 ```
+## 更换工作目录
+```
+root_path = os.path.split(os.path.realpath(__file__))[0]
+os.chdir(root_path)
+```
