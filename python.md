@@ -1,41 +1,24 @@
 # python 学习
-## 全局变量和局部变量
+
+<!-- vim-markdown-toc GFM -->
+* [1 基础知识](#1-基础知识)
+    * [1.1 全局变量和局部变量](#11-全局变量和局部变量)
+    * [2.1 有序字典](#21-有序字典)
+* [2 常用系统库](#2-常用系统库)
+    * [2.1 os](#21-os)
+        * [更换工作目录](#更换工作目录)
+        * [生成 n 个字节的字符串](#生成-n-个字节的字符串)
+* [3 网络](#3-网络)
+    * [3.1 udp](#31-udp)
+
+<!-- vim-markdown-toc -->
+## 1 基础知识
+### 1.1 全局变量和局部变量
 
 ```
 对于Python2而言，对于一个全局变量，你的函数里如果只使用到了它的值，而没有对其赋值（指a = XXX这种写法）的话，就不需要声明global。相反，如果你对其赋了值的话，那么你就需要声明global。声明global的话，就表示你是在向一个全局变量赋值，而不是在向一个局部变量赋值。
 ```
-## 网络
-
-### udp
-**server**
-```
-import socket
-s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
-# 绑定端口:
-s.bind(('127.0.0.1', 9999))
-print 'Bind UDP on 9999...'
-while True:
-    # 接收数据:
-    data, addr = s.recvfrom(1024)
-    print 'Received from %s:%s.' % addr
-    print "Received data [%s]" % data
-    s.sendto('Hello, %s!' % data, addr)
-```
-**client**
-```
-import socket
-s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
-for data in ['Michael', 'Tracy', 'Sarah']:
-    # 发送数据:
-    s.sendto(data, ('127.0.0.1', 9999))
-    # 接收数据:
-    print s.recv(1024)
-s.close()
-```
-
-## 基础
-
-有序字典
+### 2.1 有序字典
 
 ```
 OrderedDict
@@ -60,8 +43,50 @@ OrderedDict([('a', 1), ('b', 2), ('c', 3)])
 >>> od.keys() # 按照插入的Key的顺序返回
 ['z', 'y', 'x']
 ```
-## 更换工作目录
+
+## 2 常用系统库
+### 2.1 os
+#### 更换工作目录
 ```
 root_path = os.path.split(os.path.realpath(__file__))[0]
 os.chdir(root_path)
+```
+#### 生成 n 个字节的字符串
+
+```
+>>> index = os.urandom(2)  
+>>> print index  
+墿  
+>>> index = os.urandom(2)  
+>>> print index  
+氡  
+```
+
+## 3 网络
+
+### 3.1 udp
+**server**
+```
+import socket
+s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+# 绑定端口:
+s.bind(('127.0.0.1', 9999))
+print 'Bind UDP on 9999...'
+while True:
+    # 接收数据:
+    data, addr = s.recvfrom(1024)
+    print 'Received from %s:%s.' % addr
+    print "Received data [%s]" % data
+    s.sendto('Hello, %s!' % data, addr)
+```
+**client**
+```
+import socket
+s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+for data in ['Michael', 'Tracy', 'Sarah']:
+    # 发送数据:
+    s.sendto(data, ('127.0.0.1', 9999))
+    # 接收数据:
+    print s.recv(1024)
+s.close()
 ```
