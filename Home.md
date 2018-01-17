@@ -6,4 +6,5 @@
 > * [其他技巧](https://github.com/BillWang139967/MyPythonLib/wiki/skills)
 
 python 实践
-> * [python](https://github.com/BillWang139967/MyPythonLib/wiki/python)
+> * [python 基础](https://github.com/BillWang139967/MyPythonLib/wiki/python)
+> * [python 源码安装](https://github.com/BillWang139967/MyPythonLib/wiki/python_src_install)
