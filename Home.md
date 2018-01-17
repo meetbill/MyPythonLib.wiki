@@ -5,5 +5,5 @@
 > * [loadrunner测试时生成测试数据工具](https://github.com/BillWang139967/MyPythonLib/tree/master/Example/create_file)
 > * [其他技巧](https://github.com/BillWang139967/MyPythonLib/wiki/skills)
 
-python 记录
+python 实践
 > * [python](https://github.com/BillWang139967/MyPythonLib/wiki/python)
