@@ -8,6 +8,8 @@
     * [2.1 os](#21-os)
         * [更换工作目录](#更换工作目录)
         * [生成 n 个字节的字符串](#生成-n-个字节的字符串)
+    * [2.2 正则表达式](#22-正则表达式)
+        * [匹配IP的正则表达式](#匹配ip的正则表达式)
 * [3 网络](#3-网络)
     * [3.1 udp](#31-udp)
 
@@ -62,6 +64,39 @@ os.chdir(root_path)
 氡  
 ```
 
+### 2.2 正则表达式
+
+#### 匹配IP的正则表达式
+
+```
+import re
+#简单的匹配给定的字符串是否是ip地址,下面的例子它不是IPv4的地址，但是它满足正则表达式
+if re.match(r"^(?:[0-9]{1,3}\.){3}[0-9]{1,3}$", "272.168,1,1"):
+    print "IP vaild"
+else:
+    print "IP invaild"
+
+#精确的匹配给定的字符串是否是IP地址
+if re.match(r"^(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)$", "223.168.1.1"):
+    print "IP vaild"
+else:
+    print "IP invaild"
+
+#简单的从长文本中提取中提取ip地址(可以提取多个IP)
+string_ip = "is this 289.22.22.22 ip ?
+result = re.findall(r"\b(?:[0-9]{1,3}\.){3}[0-9]{1,3}\b", string_ip)
+if result:
+    print result
+else:
+    print "re cannot find ip"
+
+#精确提取IP
+result = re.findall(r"\b(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\b", string_ip):
+if result:
+    print result
+else:
+    print "re cannot find ip
+```
 ## 3 网络
 
 ### 3.1 udp
