@@ -2,16 +2,17 @@
 
 <!-- vim-markdown-toc GFM -->
 * [1 基础知识](#1-基础知识)
-    * [1.1 全局变量和局部变量](#11-全局变量和局部变量)
-    * [2.1 有序字典](#21-有序字典)
+	* [1.1 全局变量和局部变量](#11-全局变量和局部变量)
+	* [2.1 有序字典](#21-有序字典)
 * [2 常用系统库](#2-常用系统库)
-    * [2.1 os](#21-os)
-        * [更换工作目录](#更换工作目录)
-        * [生成 n 个字节的字符串](#生成-n-个字节的字符串)
-    * [2.2 正则表达式](#22-正则表达式)
-        * [匹配IP的正则表达式](#匹配ip的正则表达式)
+	* [2.1 os](#21-os)
+		* [更换工作目录](#更换工作目录)
+		* [生成 n 个字节的字符串](#生成-n-个字节的字符串)
+	* [2.2 正则表达式](#22-正则表达式)
+		* [匹配IP的正则表达式](#匹配ip的正则表达式)
+	* [3.3 时间](#33-时间)
 * [3 网络](#3-网络)
-    * [3.1 udp](#31-udp)
+	* [3.1 udp](#31-udp)
 
 <!-- vim-markdown-toc -->
 ## 1 基础知识
@@ -56,12 +57,12 @@ os.chdir(root_path)
 #### 生成 n 个字节的字符串
 
 ```
->>> index = os.urandom(2)  
->>> print index  
-墿  
->>> index = os.urandom(2)  
->>> print index  
-氡  
+>>> index = os.urandom(2)
+>>> print index
+墿
+>>> index = os.urandom(2)
+>>> print index
+氡
 ```
 
 ### 2.2 正则表达式
@@ -96,6 +97,17 @@ if result:
     print result
 else:
     print "re cannot find ip
+```
+### 3.3 时间
+
+```
+>>> import datetime
+>>> now_time = datetime.datetime.now()
+>>> now_time.strftime("%Y%m%d%H%M%S")
+'20180402184132'
+>>> yes_time = now_time + datetime.timedelta(days=-7)
+>>> yes_time.strftime("%Y%m%d%H%M%S")
+'20180326184132'
 ```
 ## 3 网络
 
