@@ -107,7 +107,9 @@ else:
 '20180402184132'
 >>> yes_time = now_time + datetime.timedelta(days=-7)
 >>> yes_time.strftime("%Y%m%d%H%M%S")
-'20180326184132'
+‘20180326184132'
+
+日常打印日志：time.strftime('%Y-%m-%d %H:%M:%S',time.localtime(time.time()))
 ```
 ## 3 网络
 
