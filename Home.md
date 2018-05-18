@@ -18,3 +18,5 @@ python 实践
 > * [python 基础](https://github.com/BillWang139967/MyPythonLib/wiki/python)
 > * [python 源码安装](https://github.com/BillWang139967/MyPythonLib/wiki/python_src_install)
 
+数值计算
+> * [数值向上取整/向下取整/四舍五入](https://github.com/meetbill/MyPythonLib/wiki/math)
