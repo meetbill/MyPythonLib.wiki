@@ -1,18 +1,21 @@
 # python 学习
 
 <!-- vim-markdown-toc GFM -->
+
 * [1 基础知识](#1-基础知识)
-	* [1.1 全局变量和局部变量](#11-全局变量和局部变量)
-	* [2.1 有序字典](#21-有序字典)
+    * [1.1 全局变量和局部变量](#11-全局变量和局部变量)
+    * [2.1 有序字典](#21-有序字典)
 * [2 常用系统库](#2-常用系统库)
-	* [2.1 os](#21-os)
-		* [更换工作目录](#更换工作目录)
-		* [生成 n 个字节的字符串](#生成-n-个字节的字符串)
-	* [2.2 正则表达式](#22-正则表达式)
-		* [匹配IP的正则表达式](#匹配ip的正则表达式)
-	* [3.3 时间](#33-时间)
+    * [2.1 os](#21-os)
+        * [更换工作目录](#更换工作目录)
+        * [生成 n 个字节的字符串](#生成-n-个字节的字符串)
+    * [2.2 正则表达式](#22-正则表达式)
+        * [匹配IP的正则表达式](#匹配ip的正则表达式)
+    * [3.3 时间](#33-时间)
 * [3 网络](#3-网络)
-	* [3.1 udp](#31-udp)
+    * [3.1 udp](#31-udp)
+* [4 类](#4-类)
+    * [4.1 __str__和__repr__](#41-__str__和__repr)
 
 <!-- vim-markdown-toc -->
 ## 1 基础知识
@@ -138,4 +141,44 @@ for data in ['Michael', 'Tracy', 'Sarah']:
     # 接收数据:
     print s.recv(1024)
 s.close()
+```
+## 4 类
+
+### 4.1 __str__和__repr__
+如果要把一个类的实例变成 str，就需要实现特殊方法__str__()：
+```
+class Person(object):
+    def __init__(self, name, gender):
+        self.name = name
+        self.gender = gender
+    def __str__(self):
+        return '(Person: %s, %s)' % (self.name, self.gender)
+```
+现在，在交互式命令行下用 print 试试：
+```
+>>> p = Person('Bob', 'male')
+>>> print p
+(Person: Bob, male)
+```
+但是，如果直接敲变量 p：
+```
+>>> p
+<main.Person object at 0x10c941890>
+```
+似乎__str__() 不会被调用。
+
+因为 Python 定义了__str__()和__repr__()两种方法
+
+> * __str__()用于显示给用户
+> * __repr__()用于显示给开发人员。
+
+有一个偷懒的定义__repr__的方法：
+```
+class Person(object):
+    def __init__(self, name, gender):
+        self.name = name
+        self.gender = gender
+    def __str__(self):
+        return '(Person: %s, %s)' % (self.name, self.gender)
+    __repr__ = __str__
 ```
