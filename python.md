@@ -15,7 +15,7 @@
 * [3 网络](#3-网络)
     * [3.1 udp](#31-udp)
 * [4 类](#4-类)
-    * [4.1 __str__和__repr__](#41-__str__和__repr)
+    * [4.1 `__str__`和`__repr__`](#41-__str__和__repr__)
 
 <!-- vim-markdown-toc -->
 ## 1 基础知识
@@ -144,8 +144,8 @@ s.close()
 ```
 ## 4 类
 
-### 4.1 __str__和__repr__
-如果要把一个类的实例变成 str，就需要实现特殊方法__str__()：
+### 4.1 `__str__`和`__repr__`
+如果要把一个类的实例变成 str，就需要实现特殊方法`__str__()`：
 ```
 class Person(object):
     def __init__(self, name, gender):
@@ -165,14 +165,14 @@ class Person(object):
 >>> p
 <main.Person object at 0x10c941890>
 ```
-似乎__str__() 不会被调用。
+似乎`__str__()` 不会被调用。
 
-因为 Python 定义了__str__()和__repr__()两种方法
+因为 Python 定义了`__str__()`和`__repr__()`两种方法
 
-> * __str__()用于显示给用户
-> * __repr__()用于显示给开发人员。
+> * `__str__()`用于显示给用户
+> * `__repr__()`用于显示给开发人员。
 
-有一个偷懒的定义__repr__的方法：
+有一个偷懒的定义`__repr__`的方法：
 ```
 class Person(object):
     def __init__(self, name, gender):
