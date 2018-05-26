@@ -12,6 +12,9 @@
     * [2.2 正则表达式](#22-正则表达式)
         * [匹配IP的正则表达式](#匹配ip的正则表达式)
     * [3.3 时间](#33-时间)
+    * [2.4 pickle](#24-pickle)
+        * [函数使用](#函数使用)
+        * [可以将对象序列化到文件或者内存，然后再反序列化为对象](#可以将对象序列化到文件或者内存然后再反序列化为对象)
 * [3 网络](#3-网络)
     * [3.1 udp](#31-udp)
 * [4 类](#4-类)
@@ -113,6 +116,48 @@ else:
 ‘20180326184132'
 
 日常打印日志：time.strftime('%Y-%m-%d %H:%M:%S',time.localtime(time.time()))
+```
+### 2.4 pickle 
+pickle 模块使用的数据格式是 python专用的，并且不同版本不向后兼容，同时也不能被其他语言识别。要和其他语言交互，可以使用内置的 json  包。cPickle 是 pickle 的一个更快的 C 语言编译版本
+
+#### 函数使用
+
+```
+pickle.dump(obj,f)  
+pickle.dumps(obj,f)  
+pickle.load(f)  
+pickle.loads(f) 
+```
+pickle模块中的两个主要函数是dump()和load()：
+
+dump()函数接受一个文件句柄和一个数据对象作为参数，把数据对象以特定的格式保存到给定的文件中。当我们使用load()函数从文件中取出已保存的对象时，pickle知道如何恢复这些对象到它们本来的格式。
+
+dumps()函数执行和dump() 函数相同的序列化。取代接受流对象并将序列化后的数据保存到磁盘文件，这个函数简单的返回序列化的数据。
+
+loads()函数执行和load() 函数一样的反序列化。取代接受一个流对象并去文件读取序列化后的数据，它接受包含序列化后的数据的str对象, 直接返回的对象。
+
+#### 可以将对象序列化到文件或者内存，然后再反序列化为对象
+```
+import cPickle as pickle
+
+obj = 123, "abcdedf", ["ac", 123], {"key": "value", "key1": "value1"}
+print obj# 输出：(123, 'abcdedf', ['ac', 123], {'key1': 'value1', 'key': 'value'})
+
+# 序列化到文件
+with open(r"./a_file", "w+") as f:
+    pickle.dump(obj, f)
+
+with open(r"./a_file") as f:
+    print pickle.load(f)# 输出：(123, 'abcdedf', ['ac', 123], {'key1': 'value1', 'key': 'value'})
+
+# 序列化到内存（字符串格式保存），然后对象可以以任何方式处理如通过网络传输
+obj1 = pickle.dumps(obj)
+print type(obj1)# 输出：<type 'str'>
+print obj1# 输出：python专用的存储格式
+
+obj2 = pickle.loads(obj1)
+print type(obj2)# 输出：<type 'tuple'>
+print obj2# 输出：(123, 'abcdedf', ['ac', 123], {'key1': 'value1', 'key': 'value'})
 ```
 ## 3 网络
 
