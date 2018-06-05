@@ -20,3 +20,6 @@ python 实践
 
 数值计算
 > * [数值向上取整/向下取整/四舍五入](https://github.com/meetbill/MyPythonLib/wiki/math)
+
+定时任务
+> * [schedule](https://github.com/meetbill/MyPythonLib/wiki/schedule)
