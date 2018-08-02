@@ -26,3 +26,6 @@ python 实践
 
 excel 相关
 > * [xlwd](https://github.com/meetbill/MyPythonLib/wiki/xlwd)
+
+多进程多线程 
+> * [w_mpms](https://github.com/meetbill/MyPythonLib/wiki/mpms)
