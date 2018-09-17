@@ -14,18 +14,15 @@
 > * [loadrunner测试时生成测试数据工具](https://github.com/BillWang139967/MyPythonLib/tree/master/Example/create_file)
 > * [其他技巧](https://github.com/BillWang139967/MyPythonLib/wiki/skills)
 
-python 实践
-> * [python 基础](https://github.com/BillWang139967/MyPythonLib/wiki/python)
-> * [python 源码安装](https://github.com/BillWang139967/MyPythonLib/wiki/python_src_install)
-
-数值计算
-> * [数值向上取整/向下取整/四舍五入](https://github.com/meetbill/MyPythonLib/wiki/math)
-
-定时任务
-> * [schedule](https://github.com/meetbill/MyPythonLib/wiki/schedule)
-
-excel 相关
-> * [xlwd](https://github.com/meetbill/MyPythonLib/wiki/xlwd)
-
-多进程多线程 
-> * [w_mpms](https://github.com/meetbill/MyPythonLib/wiki/mpms)
+> * python 实践
+>   * [python 基础](https://github.com/BillWang139967/MyPythonLib/wiki/python)
+>   * [python 源码安装](https://github.com/BillWang139967/MyPythonLib/wiki/python_src_install)
+> * 数值计算
+>   * [数值向上取整/向下取整/四舍五入](https://github.com/meetbill/MyPythonLib/wiki/math)
+> * 定时任务
+>   * [schedule](https://github.com/meetbill/MyPythonLib/wiki/schedule)
+> * excel 相关
+>   * [xlwd](https://github.com/meetbill/MyPythonLib/wiki/xlwd)
+> * 多进程多线程 
+>  * [w_mpms](https://github.com/meetbill/MyPythonLib/wiki/mpms)
+> * 单元测试 [nose](https://github.com/meetbill/MyPythonLib/wiki/nose)
