@@ -9,14 +9,14 @@
 > * 以Pythonic为荣 , 以冗余拖沓为耻;    
 > * 以总结分享为荣 , 以X求其解为耻; 
 
-> * [开发环境](https://github.com/BillWang139967/MyPythonLib/wiki/dev_env)
-> * [存储测试工具](https://github.com/BillWang139967/MyPythonLib/wiki/store_test)-----------检验存储在存储数据时，数据的一致性方面
-> * [loadrunner测试时生成测试数据工具](https://github.com/BillWang139967/MyPythonLib/tree/master/Example/create_file)
-> * [其他技巧](https://github.com/BillWang139967/MyPythonLib/wiki/skills)
+> * [开发环境](https://github.com/meetbill/MyPythonLib/wiki/dev_env)
+> * [存储测试工具](https://github.com/meetbill/MyPythonLib/wiki/store_test)-----------检验存储在存储数据时，数据的一致性方面
+> * [loadrunner测试时生成测试数据工具](https://github.com/meetbill/MyPythonLib/tree/master/Example/create_file)
+> * [其他技巧](https://github.com/meetbill/MyPythonLib/wiki/skills)
 
 > * python 实践
->   * [python 基础](https://github.com/BillWang139967/MyPythonLib/wiki/python)
->   * [python 源码安装](https://github.com/BillWang139967/MyPythonLib/wiki/python_src_install)
+>   * [python 基础](https://github.com/meetbill/MyPythonLib/wiki/python)
+>   * [python 源码安装](https://github.com/meetbill/MyPythonLib/wiki/python_src_install)
 > * 数值计算
 >   * [数值向上取整/向下取整/四舍五入](https://github.com/meetbill/MyPythonLib/wiki/math)
 > * 定时任务
