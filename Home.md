@@ -25,4 +25,6 @@
 >   * [xlwd](https://github.com/meetbill/MyPythonLib/wiki/xlwd)
 > * 多进程多线程 
 >  * [w_mpms](https://github.com/meetbill/MyPythonLib/wiki/mpms)
-> * 单元测试 [nose](https://github.com/meetbill/MyPythonLib/wiki/nose)
+> * 单元测试 
+>  * [nose](https://github.com/meetbill/MyPythonLib/wiki/nose)
+>  * [pytest](https://github.com/meetbill/MyPythonLib/wiki/pytest)
