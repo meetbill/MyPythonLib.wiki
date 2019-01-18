@@ -149,3 +149,5 @@ pytest test_se.py -s -n 4
 ## 3 目录
 tmpdir.strpath 测试文件所在目录路径，可以通过 tmpdir.__dict__ 输出
 
+pytest -s 可以输出print 信息
+
