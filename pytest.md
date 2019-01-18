@@ -146,3 +146,6 @@ pytest test_se.py -s
   另外，pytest 的多种运行模式是可以叠加执行的，比如说，你想同时运行 4 个进程，又想打印出 print 的内容。可以用：
 pytest test_se.py -s -n 4
 
+## 3 目录
+tmpdir.strpath 测试文件所在目录路径，可以通过 tmpdir.__dict__ 输出
+
