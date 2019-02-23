@@ -26,7 +26,8 @@
 > * 多进程多线程 
 >   * [w_mpms](https://github.com/meetbill/MyPythonLib/wiki/mpms)
 >   * 轻量级任务队列----[huey](https://github.com/coleifer/huey)，日常使用中可以替代 celery
->     * https://blog.51cto.com/rfyiamcool/1549871
+>     * （比celery轻型，比mrq、rq要好用 ！）
+>     * 参考文档:https://blog.51cto.com/rfyiamcool/1549871
 > * 单元测试 
 >   * [nose](https://github.com/meetbill/MyPythonLib/wiki/nose)
 >   * [pytest](https://github.com/meetbill/MyPythonLib/wiki/pytest)
