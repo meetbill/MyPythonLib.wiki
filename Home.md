@@ -25,6 +25,8 @@
 >   * [xlwd](https://github.com/meetbill/MyPythonLib/wiki/xlwd)
 > * 多进程多线程 
 >   * [w_mpms](https://github.com/meetbill/MyPythonLib/wiki/mpms)
+>   * 轻量级任务队列，无依赖[huey](https://github.com/coleifer/huey)，日常使用中可以替代 celery
+>     * https://blog.51cto.com/rfyiamcool/1549871
 > * 单元测试 
 >   * [nose](https://github.com/meetbill/MyPythonLib/wiki/nose)
 >   * [pytest](https://github.com/meetbill/MyPythonLib/wiki/pytest)
