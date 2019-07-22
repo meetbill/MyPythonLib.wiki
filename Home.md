@@ -9,7 +9,6 @@
 > * 以Pythonic为荣 , 以冗余拖沓为耻;    
 > * 以总结分享为荣 , 以X求其解为耻; 
 
-> * [开发环境](https://github.com/meetbill/MyPythonLib/wiki/dev_env)
 > * [存储测试工具](https://github.com/meetbill/MyPythonLib/wiki/store_test)-----------检验存储在存储数据时，数据的一致性方面
 > * [loadrunner测试时生成测试数据工具](https://github.com/meetbill/MyPythonLib/tree/master/Example/create_file)
 > * [其他技巧](https://github.com/meetbill/MyPythonLib/wiki/skills)
