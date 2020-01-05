@@ -30,3 +30,5 @@
 > * 单元测试 
 >   * [nose](https://github.com/meetbill/MyPythonLib/wiki/nose)
 >   * [pytest](https://github.com/meetbill/MyPythonLib/wiki/pytest)
+> * 自己编译 python
+>   * [下载 python](https://www.python.org/ftp/python/)
