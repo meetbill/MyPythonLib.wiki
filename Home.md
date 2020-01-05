@@ -32,3 +32,10 @@
 >   * [pytest](https://github.com/meetbill/MyPythonLib/wiki/pytest)
 > * 自己编译 python
 >   * [下载 python](https://www.python.org/ftp/python/)
+
+```
+tar zxf Python-2.7.10.tgz
+cd Python-2.7.10
+./configure --prefix=/usr/local/python
+make && make install
+```
