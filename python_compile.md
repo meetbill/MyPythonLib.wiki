@@ -16,3 +16,11 @@ for op in range(len(opcode.opname)):
   print('0x%.2X(%.3d): %s' % (op, op, opcode.opname[op])) 
 ```
 原文:[Python 2.6.2的字节码指令集一览](https://www.iteye.com/blog/rednaxelafx-382412)
+
+## 编译 python
+```
+tar zxf Python-2.7.10.tgz
+cd Python-2.7.10
+./configure --prefix=/usr/local/python
+make && make install
+```
