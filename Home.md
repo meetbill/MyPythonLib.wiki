@@ -33,3 +33,35 @@
 > * 自己编译 python
 >   * [下载 python](https://www.python.org/ftp/python/)
 >   * [编译及反编译](https://github.com/meetbill/MyPythonLib/wiki/python_compile)
+
+
+### 3.1 流程图
+
+Python 的 for 循环用于遍历任何序列中的对象，如列表或字符串
+
+```
+for item in list:
+   print(item)
+```
+
+```
+                   | 
+                   | 
+                   V 
+                   /\
+                /      \
+             /            \
+  +-----> / for item in list?\ ---------------+
+  |       \                  /                |
+  |          \            /                   |
+  |             \      /                      |
+  |                \/                         |
+  |                | YES                      |
+  |                V                          |
+  |        +---------------+                  |
+  |        | print(item)   |                  V
+  |        +---------------+           /-------------\
+  |                |                   |    over     |
+  +----------------+                   \-------------/
+```
+
